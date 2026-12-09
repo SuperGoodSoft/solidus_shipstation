@@ -17,6 +17,8 @@ else
   gem "solidus_frontend", github: "solidusio/solidus", branch: branch
 end
 
+gem "json", "< 3"
+
 # Needed to help Bundler figure out how to resolve dependencies,
 # otherwise it takes forever to resolve them.
 # See https://github.com/bundler/bundler/issues/6677
